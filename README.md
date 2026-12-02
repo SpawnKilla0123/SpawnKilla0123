@@ -1,52 +1,9 @@
 under construction... come back later!
 
-<details>
-   <summary>  ${\textsf{\color{#C4F2EE}info for now while I remake my readme }}$ </summary> <br>
-${\textsf{\color{#C4F2EE}refer to me as Camryn or Toby }}$ <br>
-${\textsf{\color{#6A70D9}I block freely, always iweCau I bite }}$ <br>
-${\textsf{\color{#5F5BD9}poly , asexual-spectrum }}$ <br>
-${\textsf{\color{#5344C5}byf I have a high ego and I get irritated easily }}$ <br>
-${\textsf{\color{#3124A9}don't mention romantic jokes around me thx }}$
-${\textsf{\color{#3124A9}INFP so/sp 694 6w5 }}$
-</details> <br>
+[![Untitled1289-20261202232022.png](https://i.postimg.cc/636F4wL1/Untitled1289-20261202232022.png)](https://postimg.cc/67SMFkPd) <br>
+[![Untitled1289-20261202232610.png](https://i.postimg.cc/ZnpQ1RTz/Untitled1289-20261202232610.png)](https://postimg.cc/0K5ZS9MV) <br>
 
-<img width="1238" height="400" alt="Untitled183_20261111130543" src="https://github.com/user-attachments/assets/9e158900-578e-4239-ae6e-fa939e4fb116" /> <br>
-<img width="400" height="51" alt="Untitled1271_20261112105430" src="https://github.com/user-attachments/assets/fde8f352-d4a3-4b6c-a08a-a60bf39e40ec" /> <br>
-
-<p align="center">
-  ∑  ✚   Camryn¹     Toby²       ⠀⠀⠀⠀  
-⠀(◠ ˔ ◠    She   They  (they prefer) ꕀ
- ⎯ taken <3 
-</p>
-           
-
-<img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/dd572f16-d433-4dff-bab4-3d259d3411d0" /> <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/afa32ad1-59b3-4ffd-a6dc-8f3c62f58bfb" /> <br>
-
-
-<img width="800" height="644" alt="output-onlinegiftools1-ezgif com-optimize" src="https://github.com/user-attachments/assets/8a799c96-9031-4752-89b7-4e3f27a48149" /> <br>
-
-<p align="center">
-  ( ωh۫ყ   Ꮷօ   thᥱ۫ಽᥱ   ᥱyᥱ۫ಽ  ݂   ༷⁾
-⊹ ۫ ⁽⁽   oƒ   ოι۫ոᥱ   𝖼𝗋ყ？⋮     ﹚₊
-</p>
-
-
-<img width="1920" height="1375" alt="Untitled182_20261111130320" src="https://github.com/user-attachments/assets/337cd0db-0b6e-4d79-9c06-44c857fdcbd8" /> <br>
-
-
-<p align="center">
-17y/o　꒰๑ '   ' ๑꒱　-15 dni pls　𑁯𓈒　
-◟ ͜𓏼　pls　　bmf　　ᘞ ˚
-</p>
-       
-　　　　
-<img width="400" height="51" alt="Untitled1271_20261112105430" src="https://github.com/user-attachments/assets/fde8f352-d4a3-4b6c-a08a-a60bf39e40ec" /> <br>
-
-<details>
-   <summary>  ${\textsf{\color{#C4F2EE} credit }}$ </summary> <br>
-<a href=https://github.com/xxjardxgalf-yaoi69xx>@xxjardxgalf-yaoi69xx</a> <br>
-</details>
-   
+[![Untitled1288-20261202232912.png](https://i.postimg.cc/x14WJBpB/Untitled1288-20261202232912.png)](https://postimg.cc/yD0f2pHT) <br>
 <details>
    <summary>  ${\textsf{\color{#C4F2EE} Wonderful gang }}$ </summary> <br>
 <a href=https://github.com/Iiquidsmooth>@Iiquidsmooth</a> <br>

@@ -4,7 +4,7 @@ under construction... come back later!
 [![Untitled1289-20261202232610.png](https://i.postimg.cc/ZnpQ1RTz/Untitled1289-20261202232610.png)](https://postimg.cc/0K5ZS9MV) <br>
 
 [![Untitled1288-20261202232912.png](https://i.postimg.cc/x14WJBpB/Untitled1288-20261202232912.png)](https://postimg.cc/yD0f2pHT) <br>
-<img width="1024" height="1024" alt="IMG_4664" src="https://github.com/user-attachments/assets/36f76406-e233-498d-a467-8d707fa54df6" /> <br>
+<img width="224" height="224" alt="IMG_4664" src="https://github.com/user-attachments/assets/36f76406-e233-498d-a467-8d707fa54df6" /> <br>
 
 <details>
    <summary>  ${\textsf{\color{#C4F2EE} Wonderful gang }}$ </summary> <br>
